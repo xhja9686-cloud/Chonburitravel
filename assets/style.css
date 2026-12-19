@@ -24,3 +24,7 @@
 .travel-item h4{margin:0 0 5px;font-size:13px;color:#315e55}
 .travel-item p{margin:0;color:#52645b;line-height:1.75}
 @media(max-width:600px){.travel-info{padding:14px}}
+
+/* Make the attraction details and travel information action obvious on mobile */
+.card-actions button.detail-action{display:inline-flex;align-items:center;justify-content:center;background:#1c635c;color:#fff;border:1px solid #1c635c;border-radius:7px;padding:10px 14px;font-size:13px;font-weight:700;min-height:42px;}
+.card-actions button.detail-action:focus-visible{outline:3px solid #db9b42;outline-offset:3px;}
