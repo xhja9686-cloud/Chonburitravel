@@ -23,7 +23,8 @@
       "latitude": 13.295402,
       "longitude": 100.909835
     },
-    "mapQuery": "13.295402,100.909835"
+    "mapQuery": "13.295402,100.909835",
+    "mapPlaceId": "ChIJzwxgI7C0AjERShi5dyiRcJI"
   },
   {
     "id": "kohlarn",
